@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Pugazhenthi M - B.Tech Artificial Intelligence and Data Science student portfolio">
+
+    <meta name="author"
+          content="Pugazhenthi M">
+
+    <title>Pugazhenthi M | Portfolio</title>
+
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <!-- Main CSS -->
+    <link rel="stylesheet"
+          href="style.css">
+
+
+    <!-- Extra Navigation Fix -->
+    <style>
+
+        /* Navigation spacing */
+        .nav-links {
+            display: flex !important;
+            align-items: center;
+            gap: 38px !important;
+        }
+
+        .nav-links a {
+            white-space: nowrap;
+            text-decoration: none;
+        }
+
+        .theme-btn {
+            margin-left: 5px;
+        }
+
+
+        /* Profile image */
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hexagon {
+            width: 220px;
+            height: 245px;
+
+            position: relative;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            overflow: hidden;
+
+            background: #00d9f5;
+
+            clip-path: polygon(
+                50% 0%,
+                93% 25%,
+                93% 75%,
+                50% 100%,
+                7% 75%,
+                7% 25%
+            );
+
+            padding: 5px;
+
+            filter:
+                drop-shadow(0 0 10px #00d9f5)
+                drop-shadow(0 0 25px rgba(0, 217, 245, 0.45));
+        }
+
+
+        .hexagon img {
+            width: 100%;
+            height: 100%;
+
+            display: block;
+
+            object-fit: cover;
+
+            background: #07171d;
+
+            clip-path: polygon(
+                50% 0%,
+                93% 25%,
+                93% 75%,
+                50% 100%,
+                7% 75%,
+                7% 25%
+            );
+        }
+
+
+        /* Mobile navigation */
+        @media (max-width: 650px) {
+
+            .nav-links {
+                gap: 20px !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =================================
+         HEADER
+    ================================== -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+
+            <!-- Logo -->
+            <a href="index.html"
+               class="logo"
+               aria-label="Pugazhenthi M Home">
+
+                Pugazhenthi M
+
+            </a>
+
+
+            <!-- Mobile Menu -->
+            <button class="menu-btn"
+                    type="button"
+                    aria-label="Open navigation menu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+
+           <div class="nav-links">
+
+    <a href="index.html" class="active">
+        Home
+    </a>
+
+    <a href="about.html">
+        About
+    </a>
+
+    <a href="projects.html">
+        Projects
+    </a>
+
+    <a href="contact.html">
+        Contact
+    </a>
+
+    <button class="theme-btn"
+            aria-label="Toggle dark mode"
+            type="button">
+
+        <i class="fa-regular fa-moon"></i>
+
+    </button>
+
+</div>
+
+    </header>
+
+
+
+    <!-- =================================
+         MAIN
+    ================================== -->
+
+    <main>
+
+
+        <!-- =================================
+             HERO SECTION
+        ================================== -->
+
+        <section class="hero">
+
+
+            <!-- LEFT SIDE -->
+            <div class="hero-content">
+
+
+                <p class="welcome">
+
+                    WELCOME TO MY PORTFOLIO
+
+                </p>
+
+
+                <h1>
+
+                    Hi, I'm
+                    <span>Pugazhenthi M</span>
+
+                </h1>
+
+
+                <h2>
+
+                    Aspiring
+                    <span>Software Developer</span>
+
+                </h2>
+
+
+                <p class="hero-description">
+
+                    I am a B.Tech student in
+                    Artificial Intelligence and Data Science.
+
+                </p>
+
+
+                <p class="hero-description">
+
+                    I love building web applications
+                    and learning new technologies.
+
+                </p>
+
+
+                <!-- Buttons -->
+                <div class="hero-buttons">
+
+
+                    <a href="projects.html"
+                       class="btn primary-btn">
+
+                        View My Projects
+
+                    </a>
+
+
+                    <a href="contact.html"
+                       class="btn secondary-btn">
+
+                        Contact Me
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================
+                 RIGHT SIDE - PROFILE PHOTO
+            ================================== -->
+
+            <div class="hero-image">
+
+
+                <div class="hexagon">
+
+
+                    <!--
+                        YOUR PHOTO
+
+                        Folder:
+                        images
+
+                        File:
+                        profile.jpg
+
+                        Complete path:
+                        ./images/profile.jpeg
+                    -->
+
+                    <img src="./images/profile.jpeg"
+                         alt="Profile photo of Pugazhenthi M"
+                         onerror="this.alt='Profile image not found';">
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+
+
+        <!-- =================================
+             SKILLS SECTION
+        ================================== -->
+
+        <section class="skills-section"
+                 aria-labelledby="skills-title">
+
+
+            <div class="section-title">
+
+                <h2 id="skills-title">
+
+                    My Skills
+
+                </h2>
+
+                <span></span>
+
+            </div>
+
+
+
+            <div class="skills-grid">
+
+
+                <!-- HTML -->
+                <article class="skill-card">
+
+
+                    <div class="skill-icon html-icon">
+
+                        <i class="fa-brands fa-html5"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3>
+
+                            HTML5
+
+                        </h3>
+
+
+                        <p>
+
+                            Creating semantic and accessible
+                            web pages using modern HTML5.
+
+                        </p>
+
+                    </div>
+
+
+                </article>
+
+
+
+                <!-- CSS -->
+                <article class="skill-card">
+
+
+                    <div class="skill-icon css-icon">
+
+                        <i class="fa-brands fa-css3-alt"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3>
+
+                            CSS3
+
+                        </h3>
+
+
+                        <p>
+
+                            Building responsive and visually
+                            structured layouts using modern CSS.
+
+                        </p>
+
+                    </div>
+
+
+                </article>
+
+
+
+                <!-- JavaScript -->
+                <article class="skill-card">
+
+
+                    <div class="skill-icon js-icon">
+
+                        <i class="fa-brands fa-js"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3>
+
+                            JavaScript
+
+                        </h3>
+
+
+                        <p>
+
+                            Developing interactive web
+                            applications with JavaScript.
+
+                        </p>
+
+                    </div>
+
+
+                </article>
+
+
+
+                <!-- Python -->
+                <article class="skill-card">
+
+
+                    <div class="skill-icon python-icon">
+
+                        <i class="fa-brands fa-python"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3>
+
+                            Python
+
+                        </h3>
+
+
+                        <p>
+
+                            Developing programs and solving
+                            problems using Python.
+
+                        </p>
+
+                    </div>
+
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =================================
+         FOOTER
+    ================================== -->
+
+    <footer class="footer">
+
+
+        <p>
+
+            © 2026 Pugazhenthi M.
+            All rights reserved.
+
+        </p>
+
+
+        <div class="social-links">
+
+<a href="https://github.com/Pugazhenthi86"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="GitHub">
+
+    <i class="fa-brands fa-github"></i>
+
+</a>
+
+
+            
+
+
+            <a href="https://www.linkedin.com/in/pugazhenthi-m-13299b399?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="LinkedIn">
+
+    <i class="fa-brands fa-linkedin-in"></i>
+
+</a>
+
+            <a href="#"
+               aria-label="Instagram">
+
+                <i class="fa-brands fa-instagram"></i>
+
+            </a>
+            <a href="#"
+               aria-label="facebook">
+
+                <i class="fa-brands fa-facebook"></i>
+
+            </a>
+
+
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
